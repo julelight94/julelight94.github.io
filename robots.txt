@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://julelight94.github.io/ai-research-journal/sitemap.xml
